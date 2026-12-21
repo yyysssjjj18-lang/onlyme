@@ -1,0 +1,179 @@
+* {
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+
+body {
+    background-color: rgb(56, 199, 255);
+}
+
+.책상1 {
+    background-color: rgb(255, 255, 0);
+    width: 10vw;
+    height: 30vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    top: 10vh; 
+    left: 4vw; 
+}
+
+.책상2 {
+    background-color: rgb(187, 187, 187);
+    width: 10vw;
+    height: 25vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    top: 43vh; 
+    left: 4vw; 
+}
+
+.의자1 {
+    background-color: rgb(255, 255, 0);
+    width: 15vw;
+    height: 15vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    top: 17vh; 
+    left: 18vw; 
+}
+
+.의자2 {
+    background-color: rgb(187, 187, 187);
+    width: 15vw;
+    height: 15vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    top: 47vh; 
+    left: 18vw; 
+}
+
+.문 {
+    background-color: rgb(187, 187, 187);
+    width: 3vw;
+    height: 20vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    bottom: 3vh; 
+    left: 4vw; 
+}
+
+.창문 {
+    background-color: rgb(255, 255, 0);
+    width: 40vw;
+    height: 3vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    top: 2vh; 
+    left: 7vw; 
+}
+
+.가방1 {
+    background-color: rgb(255, 255, 0);
+    width: 3vw;
+    height: 5vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    top: 8vh; 
+    left: 40vw; 
+}
+
+.가방2 {
+    background-color: rgb(255, 255, 0);
+    width: 3vw;
+    height: 5vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    top: 8vh; 
+    left: 44vw; 
+}
+
+.책장1 {
+    background-color: rgb(255, 255, 0);
+    width: 20vw;
+    height: 7vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    top: 2vh; 
+    right: 30vw; 
+}
+
+.책장2 {
+    background-color: rgb(255, 255, 0);
+    width: 20vw;
+    height: 7vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    top: 2vh; 
+    right: 7vw; 
+}
+
+.침대 {
+    background-color: rgb(187, 187, 187);
+    width: 20vw;
+    height: 60vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    top: 15vh; 
+    right: 7vw; 
+}
+
+.옷장 {
+    background-color: rgb(187, 187, 187);
+    width: 40vw;
+    height: 15vh;
+    border: 2px solid black;
+    padding: 0px;
+    position: absolute;
+    bottom: 2vh; 
+    right: 7vw; 
+}
+
+@media screen and (max-width: 900px) {
+    body {
+        background-color: black;
+
+        .창문 {
+            background-color: rgb(187, 187, 187);
+        }
+        .가방1 {
+            background-color: rgb(187, 187, 187);
+        }
+        .가방2 {
+            background-color: rgb(187, 187, 187);
+        }
+        .책장1 {
+            background-color: rgb(187, 187, 187);
+        }
+        .책장2 {
+            background-color: rgb(187, 187, 187);
+        }
+        .책상2 {
+            background-color: rgb(255, 255, 0);
+        }
+        .의자2 {
+            background-color: rgb(255, 255, 0);
+        }
+        .침대 {
+            background-color: rgb(255, 255, 0);
+        }
+        .문 {
+            background-color: rgb(255, 255, 0);
+        }
+        .옷장 {
+            background-color: rgb(255, 255, 0);
+        }
+    }
+}
